@@ -1,4 +1,4 @@
-# Welcome to the DCU SPARC (Space and Robotics Club) Telescope wiki!
+# Welcome to the DCU SPARC (Space and Robotics Club) Telescope Project wiki!
 
 The project was suggested by one of the club members (Danil Chatuncev).
 
