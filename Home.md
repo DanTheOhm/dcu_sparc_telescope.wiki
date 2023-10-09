@@ -1,6 +1,6 @@
 # Welcome to the DCU SPARC (Space and Robotics Club) Telescope wiki!
 
-The project was suggested to the club by one of the club members (Danil Chatuncev).
+The project was suggested by one of the club members (Danil Chatuncev).
 
 The initial goal is to build the project based on Handley Telescope design to be found on Printables (https://www.printables.com/model/268580-hadley-telescope-remix-metric-mods-more).
 
