@@ -11,4 +11,8 @@ Additional upgrades/improvements were suggested during initial project review th
 * Accelerometer module for unit direction
 * Based on above, automating the telescope for self-initializing, self-navigating, star tracking and more
 
+
+***
+
+
 Please note that this project is not a step-by-step guide how to build the telescope, but rather a way to track project progress and document the journey as we progress.
