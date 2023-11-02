@@ -3,3 +3,6 @@
 
 # Telescope Assembly/Calibration
 Malhar Phadke
+
+# Electronics and Software
+Evan
